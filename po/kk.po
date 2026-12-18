@@ -24,7 +24,7 @@ msgstr "%s таңдаулы браузеріңізге жіберу сәтсіз
 
 #: src/smartbookmark.c:265 src/smartbookmark.desktop.in:5
 msgid "Query websites from the Xfce panel"
-msgstr "Xfce панелінен веб-сайттарды сұрату"
+msgstr "Xfce панелінен веб-сайттарға сұраным жіберу"
 
 #: src/smartbookmark.c:291
 msgid "Smartbookmark"
@@ -41,11 +41,11 @@ msgstr "Баптаулар"
 #. text label
 #: src/smartbookmark.c:310
 msgid "Label:"
-msgstr "Белгі:"
+msgstr "Жапсырма:"
 
 #: src/smartbookmark.c:329
 msgid "Hide label"
-msgstr "Белгіні жасыру"
+msgstr "Жапсырманы жасыру"
 
 #. url label
 #: src/smartbookmark.c:338
